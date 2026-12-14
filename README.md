@@ -4,11 +4,12 @@
 Este projeto tem como objetivo organizar e armazenar dados do IMDb para futuras análises exploratórias e estudos de ciência de dados.
 
 ## Estrutura
-- Códigos/: scripts
-- Dados/: armazenamento dos dados.
-- Documentos/: documentação do projeto.
-- Imagens/: imagens e visualizações.
-- Testes/: testes de código.
+- data/: armazenamento dos dados.
+- docs/: documentação do projeto.
+- images/: imagens e visualizações.
+- notebooks/: notebooks para análises exploratórias.
+- src/: scripts Python.
+- tests/: testes de código.
 
 ## Como utilizar o projeto
 
@@ -21,14 +22,16 @@ Este projeto tem como objetivo organizar e armazenar dados do IMDb para futuras 
 - Python
 - CSV
 
-## Registro da alteração
+## Registro da melhoria
 
-- O que mudou: inclusão de instruções para utilização do projeto.
-- Por que mudou: facilitar o entendimento e a reprodução do projeto.
-- Como testar: seguir as instruções e verificar se o arquivo CSV pode ser localizado e utilizado.
+- O que mudou: inclusão de instruções de utilização do projeto e informações sobre a revisão.
+- Por que mudou: facilitar a compreensão e a reprodução do projeto.
+- Como testar: verificar se o arquivo tab_imdb.csv está na pasta data/ e se as instruções permitem localizar e carregar o dataset utilizando Python e Pandas.
 
 ## Revisão do repositório
 
-- Organização dos arquivos: adequada.
+- Organização dos arquivos: adequada, com pastas separadas por finalidade.
 - Mensagens de commit: claras e descritivas.
-- Funcionamento da alteração: aprovado.
+- Funcionamento da alteração: instruções conferidas e compatíveis com a estrutura do projeto.
+
+Veredito: APROVAÇÃO.
